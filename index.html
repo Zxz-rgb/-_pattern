@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>"彝" Pattern Merge Puzzle</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>"彝" Pattern Merge Puzzle</h1>
+        <div class="controls"> 
+          <br>
+          <div>Score: <span id="score">0</span></div>
+          <div>Next shuffle in: <span id="countdown">01:00</span></div>
+          <button id="reset">Reset</button>
+          <button id="shuffle">Shuffle</button>
+        </div>
+      </header>
+
+      <main>
+  <div id="game-info">Click any two patterns to flip them, merge them. Here, you could explore the diversity of “彝” culture</div>
+  <div id="pattern-area" class="pattern-area"></div>
+      </main>
+
+      <!-- particle layer (continuous merging, no victory modal) -->
+      <div id="particles" class="particles" aria-hidden="true"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
